@@ -1,1 +1,1 @@
-console.log("index 3 file");
+console.log("index 3 file,,,,");
